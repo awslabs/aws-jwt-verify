@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-cognito-identity-provider": "^3.1168.0",
-    "aws-cdk-lib": "^2.277.0",
+    "aws-cdk-lib": "^2.280.0",
     "constructs": "^10.8.1",
     "dotenv": "^16.6.1",
     "jsdom": "^31.3.0",
