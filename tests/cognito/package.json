@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
-    "@types/jsdom": "^21.1.7",
+    "@types/jsdom": "^30.0.0",
     "@types/node": "22.10.3",
     "aws-cdk": "^2.1148.1",
     "cdk-nag": "^2.38.2",
@@ -27,7 +27,7 @@
     "aws-cdk-lib": "^2.277.0",
     "constructs": "^10.8.1",
     "dotenv": "^16.6.1",
-    "jsdom": "^25.0.1",
+    "jsdom": "^31.3.0",
     "source-map-support": "^0.5.21"
   },
   "allowScripts": {
